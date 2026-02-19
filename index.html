@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>For Someone Special ❤️</title>
+
+<style>
+body {
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(to bottom, #4b0000, #990000);
+    overflow: hidden;
+    font-family: 'Segoe UI', sans-serif;
+    color: white;
+    text-align: center;
+}
+
+/* Fade In */
+.fade {
+    opacity: 0;
+    animation: fadeIn 2s forwards;
+}
+
+@keyframes fadeIn {
+    to { opacity: 1; }
+}
+
+/* Main Message */
+#message {
+    margin-top: 18%;
+    font-size: 28px;
+    width: 80%;
+    margin-left: auto;
+    margin-right: auto;
+    line-height: 1.6;
+}
+
+/* Glowing Name */
+.name {
+    font-size: 40px;
+    margin-top: 20px;
+    animation: glow 2s infinite alternate;
+}
+
+@keyframes glow {
+    from { text-shadow: 0 0 10px #fff; }
+    to { text-shadow: 0 0 30px #ff9999; }
+}
+
+/* Floating Soft Hearts */
+.heart {
+    position: absolute;
+    font-size: 20px;
+    animation: float 8s linear infinite;
+    opacity: 0.6;
+}
+
+@keyframes float {
+    0% { transform: translateY(100vh); }
+    100% { transform: translateY(-10vh); }
+}
+</style>
+</head>
+
+<body>
+
+<div id="message" class="fade">
+    <p>Someone very special was born on this beautiful day… ✨</p>
+    <p>And the world became a little more beautiful because of her smile 💕</p>
+
+    <div class="name">Happy Birthday Dipti ❤️</div>
+
+    <p style="margin-top:20px;">
+        Wish you many many happy returns of the day 🎉💖  
+        May your life always be filled with happiness, love and endless smiles ✨
+    </p>
+
+    <p style="margin-top:30px; font-size:20px;">
+        — From Sunil 💌
+    </p>
+</div>
+
+<script>
+// Soft Floating Hearts
+function createHeart() {
+    const heart = document.createElement("div");
+    heart.classList.add("heart");
+    heart.innerHTML = "❤️";
+    heart.style.left = Math.random() * 100 + "vw";
+    heart.style.animationDuration = (Math.random() * 5 + 5) + "s";
+    document.body.appendChild(heart);
+
+    setTimeout(() => {
+        heart.remove();
+    }, 8000);
+}
+
+setInterval(createHeart, 800);
+</script>
+
+</body>
+</html>
